@@ -51,7 +51,7 @@ DSH 插件：在侧边栏「会话时间线 v0.1.6」入口打开一个独立页
 
 ## 兼容性
 
-- 声明版本：0.1.6（2026-12-31 包名改为 `dsh-session-timeline-akmd`，重打包为 `交付物/dsh-session-timeline-akmd-0.1.6.tgz` 并重装进 desktop profile；npm 尚未发布）
+- 声明版本：0.1.6（2026-12-31 包名改为 `dsh-session-timeline-akmd`，重打包为 `交付物/dsh-session-timeline-akmd-0.1.6.tgz` 并重装进 desktop profile；2026-12-31 已发布 npm `dsh-session-timeline-akmd@0.1.6`）
 - 已验证环境：DSH 0.2.2-rc.5，Windows Desktop（`web` 客户端平台）
 - 硬门槛：`engines.dsh = ">=0.2.2-rc.5 <0.3.0-0"`。DSH 安装/启动时用 semver 校验（`includePrerelease`），本插件起点为实际验证过的 0.2.2-rc.5，上限锁在 0.3.0 之前；升到 0.3.x（含 prerelease）会被判不兼容，需回归测试后再放宽范围。
   - 上限写成 `<0.3.0-0` 而不是 `<0.3.0`：在 `includePrerelease` 语义下后者会放行 `0.3.0-rc.x`，前者不会。
