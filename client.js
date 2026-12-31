@@ -1,6 +1,6 @@
 /*
  * 会话时间线 v0.1.6—— DSH 独立全页面插件
- * 位置：plugins/dsh-session-timeline-test/client.js
+ * 位置：plugins/dsh-session-timeline-akmd/client.js
  *
  * 文件形态：DSH 客户端插件不是 ES module，而是通过 window.__ModuleLoader__.load 注册工厂函数。
  * 工厂里本插件只 require("react")，其余能力由宿主通过 props / ctx 注入；禁止 import 其它 DSH 客户端内部包。
@@ -35,7 +35,7 @@
  * 本文件不依赖外部库，保持单文件可直接被 ModuleLoader 加载。
  */
 window.__ModuleLoader__.load({
-  id: "dsh-session-timeline-test",
+  id: "dsh-session-timeline-akmd",
   factory: function (require) {
     var module = { exports: {} };
     var exports = module.exports;
@@ -45,7 +45,7 @@ window.__ModuleLoader__.load({
     var useMemo = react.useMemo;
 
     // 面板标识：同时用作 sidebar.panellist 的 id 和 main 插槽的 key，两处必须一致。
-    var PANEL_ID = "dsh-session-timeline-test";
+    var PANEL_ID = "dsh-session-timeline-akmd";
     // 分页：默认/每次加载 200 条，DOM 最多渲染 1600 条，避免大量会话一次性撑爆页面。
     var PAGE_SIZE = 200;
     var MAX_VISIBLE = 1600;

@@ -1,10 +1,17 @@
 {
-  "name": "dsh-session-timeline-test",
+  "name": "dsh-session-timeline-akmd",
   "version": "0.1.6",
   "description": "Session Timeline v0.1.6: browse sessions across all workspaces with a file-manager style list.",
-  "private": true,
   "license": "MIT",
   "author": "AK萌德 (AKMD-416)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AKMD-416/dsh-session-timeline-akmd.git"
+  },
+  "homepage": "https://github.com/AKMD-416/dsh-session-timeline-akmd#readme",
+  "bugs": {
+    "url": "https://github.com/AKMD-416/dsh-session-timeline-akmd/issues"
+  },
   "type": "module",
   "main": "index.js",
   "exports": {

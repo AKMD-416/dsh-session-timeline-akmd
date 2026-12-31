@@ -2,6 +2,13 @@
 
 DSH 插件：在侧边栏「会话时间线 v0.1.6」入口打开一个独立页面，以紧凑列表按时间浏览全部工作区的会话。
 
+## 安装
+
+- 要求：DeepSeek Harness `>=0.2.2-rc.5 <0.3.0-0`（见下方「兼容性」）
+- 从 npm 安装：在 DSH 的插件管理中添加插件，包名 `dsh-session-timeline-akmd`
+- 本地构建安装：`npm pack` 出 tgz 后，在插件管理中作为本地包安装
+- 源码与问题反馈：<https://github.com/AKMD-416/dsh-session-timeline-akmd>
+
 ## 当前能力
 
 - 列表字段：名称 + 所属工作区 + 最近用户发言 + 状态（已归档 / 未归档）+ 操作；工作区列取 `title/path/workspaceId`，过长用省略号截断并支持悬停看全名，不属于任何工作区显示「未分组」；最近用户发言与原生 `Last updated` 同口径：`max(createdAt, lastPromptAt)`，只统计用户自己发出的 prompt/steer
@@ -44,7 +51,7 @@ DSH 插件：在侧边栏「会话时间线 v0.1.6」入口打开一个独立页
 
 ## 兼容性
 
-- 声明版本：0.1.6（2026-12-29 重打包并重装进 desktop profile）
+- 声明版本：0.1.6（2026-12-31 包名改为 `dsh-session-timeline-akmd`，重打包为 `交付物/dsh-session-timeline-akmd-0.1.6.tgz` 并重装进 desktop profile；npm 尚未发布）
 - 已验证环境：DSH 0.2.2-rc.5，Windows Desktop（`web` 客户端平台）
 - 硬门槛：`engines.dsh = ">=0.2.2-rc.5 <0.3.0-0"`。DSH 安装/启动时用 semver 校验（`includePrerelease`），本插件起点为实际验证过的 0.2.2-rc.5，上限锁在 0.3.0 之前；升到 0.3.x（含 prerelease）会被判不兼容，需回归测试后再放宽范围。
   - 上限写成 `<0.3.0-0` 而不是 `<0.3.0`：在 `includePrerelease` 语义下后者会放行 `0.3.0-rc.x`，前者不会。

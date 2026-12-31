@@ -1,4 +1,4 @@
 # Declares the plugin as a Cordis loader entry.
 - insert:
-    - id: session-timeline-test
-      name: 'dsh-session-timeline-test'
+    - id: session-timeline-akmd
+      name: 'dsh-session-timeline-akmd'
